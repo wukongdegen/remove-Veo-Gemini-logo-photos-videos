@@ -2,6 +2,9 @@
 
 Công cụ xóa watermark **"Veo"** (chữ trắng mờ góc phải-dưới) khỏi video và ảnh được tạo bởi [Google Veo](https://deepmind.google/technologies/veo/).
 
+Ví dụ:
+<img width="3612" height="1182" alt="image" src="https://github.com/user-attachments/assets/fe86eab6-277b-4641-8586-e6fe29f0ed88" />
+
 Hỗ trợ hai phương thức:
 - **Node.js** (reverse-alpha blending) — xử lý frame-by-frame, giữ nguyên chất lượng
 - **Python** (FFmpeg delogo filter) — nhanh, nhẹ, không cần cài thêm package
