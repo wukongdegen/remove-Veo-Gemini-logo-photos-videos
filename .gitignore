@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Output folders (không commit file output)
+Js Output/
+py Output/
+
+# Input videos (file lớn, không commit)
+Input/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.flv
+*.m4v
+
+# Các file tạm
+*.preview.png
+*_no_wm.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.history/
